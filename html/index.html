@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Interaction System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Hashcrypt Customer System</h1>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Form</a>
+</nav>
+
+<section class="container">
+
+  <!-- FORM -->
+  <div class="form-box">
+    <h2>Customer Complaint Form</h2>
+
+    <form id="customerForm">
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Enter name">
+      <small class="error"></small>
+
+      <label>Phone</label>
+      <input type="text" id="phone" placeholder="10 digit phone">
+      <small class="error"></small>
+
+      <label>Email</label>
+      <input type="text" id="email" placeholder="Enter email">
+      <small class="error"></small>
+
+      <label>Vehicle</label>
+      <input type="text" id="vehicle" placeholder="Vehicle name">
+      <small class="error"></small>
+
+      <label>Complaint</label>
+      <textarea id="complaint"></textarea>
+      <small class="error"></small>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+
+    <p id="successMsg"></p>
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-box">
+    <h2>Submissions</h2>
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Email</th>
+          <th>Vehicle</th>
+          <th>Complaint</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="noData"></p>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
